@@ -19,7 +19,7 @@ The notebooks can be run in any order to understand the key takeaways, however r
 
 ## Contribution Statement
 Ryan: I helped to gather the datasets, organize README.md, write 00_load_data, write all of q1_ryan its associated slides in the presentation.
-Brindha:
+Brindha:Helped gather datasets, assembled proposal.ipynb, write all of q3_brindha.ipynb
 Lola:
 
 ## Key Takeaways
